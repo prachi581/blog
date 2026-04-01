@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Blog</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  background:#f5f6fa;
+  color:#333;
+}
+
+/* HEADER */
+header{
+  background:#6C5CE7;
+  color:white;
+  padding:20px;
+  text-align:center;
+}
+
+/* NAVBAR */
+nav{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  background:#fff;
+  padding:12px;
+  flex-wrap:wrap;
+}
+
+nav a{
+  text-decoration:none;
+  color:#333;
+  font-weight:600;
+}
+
+nav a:hover{
+  color:#6C5CE7;
+}
+
+/* MAIN LAYOUT */
+.container{
+  display:flex;
+  gap:20px;
+  padding:20px;
+}
+
+/* BLOG POSTS */
+.blog{
+  flex:3;
+}
+
+.post{
+  background:white;
+  margin-bottom:20px;
+  padding:20px;
+  border-radius:10px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.post img{
+  width:100%;
+  border-radius:10px;
+}
+
+.post h2{
+  margin:10px 0;
+}
+
+.post p{
+  font-size:14px;
+}
+
+.read-btn{
+  display:inline-block;
+  margin-top:10px;
+  text-decoration:none;
+  background:#6C5CE7;
+  color:white;
+  padding:8px 15px;
+  border-radius:5px;
+}
+
+/* SIDEBAR */
+.sidebar{
+  flex:1;
+}
+
+.widget{
+  background:white;
+  padding:15px;
+  margin-bottom:20px;
+  border-radius:10px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:15px;
+  background:#6C5CE7;
+  color:white;
+  margin-top:20px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .container{
+    flex-direction:column;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h1>My Blog</h1>
+  <p>Sharing ideas & stories</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">Articles</a>
+  <a href="#">About</a>
+  <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+  <!-- BLOG POSTS -->
+  <div class="blog">
+
+    <div class="post">
+      <img src="https://via.placeholder.com/600x300">
+      <h2>First Blog Post</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Learn something new every day!</p>
+      <a href="#" class="read-btn">Read More</a>
+    </div>
+
+    <div class="post">
+      <img src="https://via.placeholder.com/600x300">
+      <h2>Web Design Tips</h2>
+      <p>Discover how to create modern and responsive websites using simple techniques.</p>
+      <a href="#" class="read-btn">Read More</a>
+    </div>
+
+    <div class="post">
+      <img src="https://via.placeholder.com/600x300">
+      <h2>Student Life Hacks</h2>
+      <p>Boost your productivity and manage your time like a pro.</p>
+      <a href="#" class="read-btn">Read More</a>
+    </div>
+
+  </div>
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+
+    <div class="widget">
+      <h3>About Me</h3>
+      <p>Hi! I'm a student sharing knowledge and ideas.</p>
+    </div>
+
+    <div class="widget">
+      <h3>Categories</h3>
+      <p>• Technology</p>
+      <p>• Education</p>
+      <p>• Lifestyle</p>
+    </div>
+
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 My Blog | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
